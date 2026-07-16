@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dayvison Resende — Desenvolvedor Full Stack</title>
+<meta name="description" content="Dayvison Resende — Desenvolvedor Full Stack autodidata. Sistemas em produção usados por clientes reais: agendamento para barbearias, PDV para eventos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-container">
+    <a href="#topo" class="logo">Dayvison<span>.dev</span></a>
+    <nav class="nav">
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <a href="#contato" class="btn btn-small">Contato</a>
+  </div>
+</header>
+
+<main>
+
+  <section id="topo" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">Desenvolvedor Full Stack</p>
+        <h1>Sistemas que rodam de verdade, com cliente de verdade pagando por eles.</h1>
+        <p class="hero-lead">
+          Autodidata, atualmente cursando <strong>Análise e Desenvolvimento de Sistemas</strong> (Tecnólogo).
+          Construo e mantenho aplicações completas em produção — do banco de dados à interface,
+          passando por integrações com hardware e pagamentos.
+        </p>
+        <div class="hero-actions">
+          <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+          <a href="https://www.linkedin.com/in/resende-dayvison/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-hidden="true">
+        <div class="panel-dot"></div>
+        <div class="panel-dot"></div>
+        <div class="panel-dot"></div>
+        <pre class="panel-code"><code>const barbeiro = {
+  status: "em produção",
+  clientes: "reais",
+  stack: ["JS", "Node",
+    "React", "Supabase"],
+  overbooking: false
+};</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="about">
+    <div class="container">
+      <h2 class="section-title">Sobre</h2>
+      <p class="section-lead">
+        Aprendi a programar por conta própria, resolvendo problemas reais de negócios pequenos —
+        e é assim até hoje: cada sistema que construo nasce de uma necessidade concreta de um
+        cliente, não de um tutorial. Hoje mantenho dois produtos comerciais em uso ativo, cuidando
+        de tudo: modelagem de banco, backend, frontend, deploy e suporte.
+      </p>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Produção real</h3>
+          <p>Os sistemas abaixo não são projetos de portfólio genéricos — são usados por clientes pagantes, com dados e operação reais.</p>
+        </div>
+        <div class="about-card">
+          <h3>Full stack por necessidade</h3>
+          <p>De impressora térmica ESC/POS a motor de cálculo de horários e comissões: cada camada do sistema, eu que construí.</p>
+        </div>
+        <div class="about-card">
+          <h3>Em formação contínua</h3>
+          <p>Cursando Análise e Desenvolvimento de Sistemas para aprofundar o que já pratico no dia a dia como autodidata.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projetos" class="projects">
+    <div class="container">
+      <h2 class="section-title">Projetos</h2>
+      <p class="section-lead">Código-fonte proprietário — os repositórios abaixo são vitrines de portfólio com trechos selecionados de código e documentação técnica completa.</p>
+
+      <div class="project-list">
+
+        <article class="project-card">
+          <div class="project-info">
+            <p class="project-tag">Produto em produção</p>
+            <h3>Finno Trato — Agendamento para Barbearias</h3>
+            <p>
+              PWA de agendamento com motor de cálculo de horários disponíveis (evita overbooking
+              cruzando expediente, almoço, folgas e agendamentos existentes), comissões dinâmicas
+              por barbeiro, comanda digital com controle de estoque e planos de assinatura recorrentes.
+            </p>
+            <ul class="project-stack">
+              <li>Vanilla JS</li>
+              <li>Tailwind CSS</li>
+              <li>Supabase</li>
+              <li>PostgreSQL</li>
+              <li>PWA</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/DayvisonResende/barber-showcase" target="_blank" rel="noopener" class="btn btn-outline btn-small">Ver showcase</a>
+              <a href="https://barber.useconectai.com.br" target="_blank" rel="noopener" class="btn btn-ghost btn-small">Ver em produção ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-info">
+            <p class="project-tag">Produto em produção</p>
+            <h3>Sistema PDV para Eventos</h3>
+            <p>
+              Ponto de venda completo para festas e feiras — caixa, cozinha em tempo real e painel
+              de retirada em TV, com impressão térmica ESC/POS (USB, Serial ou Bluetooth) e backup
+              automático em nuvem via Supabase, pensado para funcionar mesmo com internet instável.
+            </p>
+            <ul class="project-stack">
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>Socket.IO</li>
+              <li>React</li>
+              <li>SQLite</li>
+              <li>Supabase</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/DayvisonResende/pdv-eventos-showcase" target="_blank" rel="noopener" class="btn btn-outline btn-small">Ver showcase</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="stack" class="stack">
+    <div class="container">
+      <h2 class="section-title">Stack</h2>
+      <div class="stack-grid">
+        <div class="stack-group">
+          <h3>Frontend</h3>
+          <p>JavaScript (ES6+), React, Vite, Tailwind CSS, HTML5/CSS5</p>
+        </div>
+        <div class="stack-group">
+          <h3>Backend</h3>
+          <p>Node.js, Express, Socket.IO, PostgreSQL, SQLite, Supabase (Auth, Realtime, Storage)</p>
+        </div>
+        <div class="stack-group">
+          <h3>Hardware &amp; Integrações</h3>
+          <p>Impressão térmica ESC/POS (USB/Serial/Bluetooth), PWA / Service Workers</p>
+        </div>
+        <div class="stack-group">
+          <h3>Ferramentas</h3>
+          <p>Git/GitHub, SQL, arquitetura de sistemas multi-tenant</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="contact">
+    <div class="container contact-inner">
+      <h2 class="section-title">Vamos conversar</h2>
+      <p class="section-lead">Aberto a oportunidades e projetos. Código completo dos sistemas acima disponível mediante solicitação.</p>
+      <div class="contact-links">
+        <a href="tel:+5515974004846" class="contact-link">
+          <span class="contact-label">Telefone</span>
+          <span class="contact-value">(15) 97400-4846</span>
+        </a>
+        <a href="https://www.linkedin.com/in/resende-dayvison/" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">/in/resende-dayvison</span>
+        </a>
+        <a href="https://github.com/DayvisonResende" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">@DayvisonResende</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>&copy; 2026 Dayvison Resende.</p>
+  </div>
+</footer>
+
+</body>
+</html>
